@@ -555,4 +555,157 @@ Tu próxima escapada puede empezar acá.⁣
 ⁣
 📲 Consultanos por disponibilidad y tarifas.⁣⁣`
   },
+{
+    id: "CS-007",
+    titulo: "Casa con amplio terreno en Carpintería",
+    tipo: "casa",
+    operacion: "venta",
+    zona: "Carpintería",
+    moneda: "USD",
+    valorNum: 60000,
+    precioTexto: "USD 60.000",
+    ambientes: "3 Ambientes",
+    dormitorios: 2,
+    banos: 1,
+    superficie: "1.998,86 m²",
+    superficieCubierta: "84 m²",
+    extras: ["patio", "mascotas", "cochera"],
+    mapaHtml: '<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3508.7090211403056!2d-65.04649692435297!3d-32.40949597381932!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzLCsDI0JzM0LjIiUyA2NcKwMDInMzguMSJX!5e1!3m2!1ses!2sar!4v1795897008665!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>',
+    imagenes: [
+      "props/CS/CS-007/cs00701.jpg",
+      "props/CS/CS-007/cs00702.jpg",
+      "props/CS/CS-007/cs00703.jpg",
+      "props/CS/CS-007/cs00704.jpg",
+      "props/CS/CS-007/cs00705.jpg",
+      "props/CS/CS-007/cs00706.jpg",
+      "props/CS/CS-007/cs00707.jpg"
+    ],
+    descripcion: `Una propiedad que combina comodidad, funcionalidad y espacio para disfrutar del entorno.⁣
+⁣
+📍 Ubicada en Carpintería - San Luis⁣
+⁣
+Características de la propiedad:⁣
+⁣
+✓2 habitaciones.⁣
+✓Cocina.⁣
+✓Living-comedor con cielo raso de Durlock.⁣
+✓Baño.⁣
+✓Mesadas de granito Negro Brasil en cocina y baño, con bajo mesada.⁣
+✓Cuarto de herramientas o depósito de aproximadamente 12 m².⁣
+✓Cochera techada de aproximadamente 20 m².⁣
+✓Deck en el ingreso.⁣
+⁣
+Superficies:⁣
+⁣
+•Terreno: 1.998,86 m².⁣
+•Superficie cubierta: 84 m² (más cochera).⁣
+⁣
+La vivienda está construida en block vibrado y el terreno cuenta con cerramiento perimetral de tejido romboidal.⁣
+
+Se vende sin muebles.⁣
+⁣
+📲 ¿Querés conocer más sobre esta propiedad o coordinar una visita? Contactanos.⁣⁣⁣`
+  },
+{
+    id: "LT-004",
+    titulo: "LOTE en Carpintería. CON FINANCIACIÓN",
+    tipo: "lote",
+    operacion: "venta",
+    zona: "Carpintería",
+    moneda: "USD",
+    valorNum: 23000,
+    precioTexto: "USD 23.000",
+    ambientes: "Lote / Terreno",
+    superficie: "1.000 m²",
+    extras: ["patio"],
+    mapaHtml: '<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1754.5055520618325!2d-65.01099112367923!3d-32.40172499767673!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzLCsDI0JzA2LjIiUyA2NcKwMDAnMzYuOCJX!5e1!3m2!1ses!2sar!4v1795897544233!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>',
+    imagenes: [
+      "props/LT/LT-004/lt00401.jpg",
+      "props/LT/LT-004/lt00402.jpg",
+      "props/LT/LT-004/lt00403.jpg",
+    ],
+    descripcion: `Un terreno de 1.000 m² en una ubicación estratégica, con vistas hacia las sierras y espacio para proyectar tu próximo hogar o inversión.⁣
+⁣
+📍 Ubicación: Carpintería, a solo 2 cuadras de Ruta 1 y 6 cuadras de la rotonda de ingreso al centro.⁣
+⁣
+Características del terreno:⁣
+⁣
+✓Superficie total: 1.000 m² (16,29 x 60,42 m).⁣
+✓Terreno desmalezado y con arboleda.⁣
+✓Frente orientado al este, con vistas hacia las sierras.⁣
+✓Lateral norte alambrado, con vecinos permanentes en el sector.⁣
+✓Servicios de luz y agua disponibles en la puerta para solicitar su conexión.⁣
+⁣
+¡Opción de financiación!⁣
+Entrega del 50% y saldo a convenir.⁣⁣⁣⁣`
+  },
+{
+    id: "LT-005",
+    titulo: "LOTE en Carpintería arriba.",
+    tipo: "lote",
+    operacion: "venta",
+    zona: "Carpintería",
+    moneda: "USD",
+    valorNum: 37000,
+    precioTexto: "USD 37.000",
+    ambientes: "Lote / Terreno",
+    superficie: "1.600 m²",
+    extras: ["patio"],
+    mapaHtml: '<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3508.3973067728093!2d-64.99294992435233!3d-32.4175129738157!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzLCsDI1JzAzLjEiUyA2NMKwNTknMjUuNCJX!5e1!3m2!1ses!2sar!4v1795898141987!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>',
+    imagenes: [
+      "props/LT/LT-005/lt00501.jpg",
+      "props/LT/LT-005/lt00502.jpg",
+      "props/LT/LT-005/lt00503.jpg",
+    ],
+    descripcion: `Un amplio terreno en una ubicación privilegiada, ideal para quienes buscan espacio, tranquilidad y un entorno natural para proyectar.⁣
+⁣
+📍 Ubicación: Carpintería Arriba, sobre Av. Mandarinos, calle asfaltada que conduce hacia las sierras.⁣
+⁣
+Características del terreno:⁣
+⁣
+>Superficie total: 1.600 m² (20 x 80 m).⁣
+>Terreno desmalezado.⁣
+>Alambrado perimetral.⁣
+>Cuenta con tranquera de acceso.⁣
+⁣
+Opciones de compra:⁣
+⁣
+>Se escuchan propuestas de contado.⁣
+>Financiación con una entrega del 50%.⁣
+⁣
+📲 Para más información o coordinar una visita, contactanos.⁣⁣`
+  },
+{
+    id: "LT-006",
+    titulo: "LOTE EN VENTA | BALCARCE – CORTADERAS⁣",
+    tipo: "lote",
+    operacion: "venta",
+    zona: "Cortaderas",
+    moneda: "USD",
+    valorNum: 8500,
+    precioTexto: "USD 8.500",
+    ambientes: "Lote / Terreno",
+    superficie: "1.007 m²",
+    extras: ["patio"],
+    mapaHtml: '',
+    imagenes: [
+      "props/LT/LT-006/lt00601.jpg",
+      "props/LT/LT-006/lt00602.jpg",
+      "props/LT/LT-006/lt00603.jpg",
+    ],
+    descripcion: `Un terreno de esquina, en un entorno tranquilo y con vistas a las sierras. Una buena oportunidad para quienes buscan un espacio donde construir o invertir en una zona rodeada de naturaleza.⁣
+⁣
+📍 Ubicación: Loteo Tierra Soñada, Balcarce, Cortaderas. A 5 km de Ruta 1 y del ingreso al Dique Piscu Yaco.⁣
+⁣
+Características del lote:⁣
+⁣
+✓Superficie total: 1.007 m².⁣
+✓Lote en esquina, con 27 m de frente al este y 28,50 m al norte.⁣
+✓Terreno desmalezado.⁣
+✓Postes colocados para continuar con el alambrado.⁣
+✓Servicios de agua y luz disponibles.⁣
+✓Entorno tranquilo, con vecinos y vistas a las sierras.⁣
+⁣
+📲 Para más información o coordinar una visita, contactanos.⁣⁣⁣`
+  },
 ];
