@@ -167,7 +167,16 @@
         }
       }
 
-      if (propiedad) {
+      if (propiedad && propiedad.visible === false) {
+        document.getElementById('detalleZona').textContent = `${propiedad.zona} • REF: ${propiedad.id}`;
+        document.getElementById('detalleTitulo').textContent = "Propiedad no disponible temporalmente";
+        document.getElementById('detalleContenido').innerHTML = `
+          <div style="grid-column: 1 / -1;">
+            <p>Esta propiedad se encuentra momentáneamente fuera de publicación por tareas de mantenimiento y refacción.</p>
+            <a href="propiedades.html" class="boton boton--primario" style="display: inline-block; margin-top: 1rem;">Ver otras propiedades disponibles</a>
+          </div>
+        `;
+      } else if (propiedad) {
         document.getElementById('detalleZona').textContent = `${propiedad.zona} • REF: ${propiedad.id}`;
         document.getElementById('detalleTitulo').textContent = propiedad.titulo;
         document.title = `${propiedad.titulo} (${propiedad.id}) | Tercer Aire`;

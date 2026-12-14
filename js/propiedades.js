@@ -291,9 +291,9 @@ Ubicada a 14 cuadras de la Ruta 1, a la altura del km 17 y cerca del acceso al p
 La vivienda dispone de:⁣
 ⁣
 ✓1 dormitorio.⁣
-⁣✓Cocina-comedor.⁣
-⁣✓Baño.⁣
-⁣✓Galería y cochera.⁣
+✓Cocina-comedor.⁣
+✓Baño.⁣
+✓Galería y cochera.⁣
 ⁣
 El terreno se encuentra alambrado con cinco hilos y desmalezado. Cuenta con servicios de agua y luz.⁣
 ⁣
@@ -347,6 +347,7 @@ Requisitos de ingreso:⁣
   },
 {
     id: "LC-001",
+    visible: false, // Oculto temporalmente mientras se repara
     titulo: "Locales en ALQUILER en Carpintería⁣",
     tipo: "local",
     destacada: true,
@@ -707,5 +708,45 @@ Características del lote:⁣
 ✓Entorno tranquilo, con vecinos y vistas a las sierras.⁣
 ⁣
 📲 Para más información o coordinar una visita, contactanos.⁣⁣⁣`
+  },
+{
+    id: "DP-002",
+    titulo: "ALQUILER en Carpintería a una cuadra de la plaza⁣",
+    tipo: "departamento",
+    operacion: "alquiler",
+    zona: "Carpintería",
+    moneda: "ARS",
+    valorNum: 380000,
+    precioTexto: "ARS 380.000",
+    ambientes: "2 Ambientes",
+    dormitorios: 2,
+    banos: 1,
+    superficie: "",
+    superficieCubierta: "",
+    extras: [""],
+    mapaHtml: '<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d877.188150266744!2d-65.0103280714909!3d-32.4083749983569!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzLCsDI0JzMwLjIiUyA2NcKwMDAnMzQuOSJX!5e1!3m2!1ses-419!2sar!4v1797206794556!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>',
+    imagenes: [
+      "props/DP/DP-002/dp00201.jpg",
+      "props/DP/DP-002/dp00202.jpg",
+      "props/DP/DP-002/dp00203.jpg",
+      "props/DP/DP-002/dp00204.jpg",
+      "props/DP/DP-002/dp00205.jpg",
+      "props/DP/DP-002/dp00206.jpg",
+      "props/DP/DP-002/dp00207.jpg"
+    ],
+    descripcion: `Si buscás amplitud, calidez y ubicación estratégica en el centro de Carpintería, este departamento en planta alta es una gran opción.⁣
+⁣
+Cuenta con:⁣
+⁣
+✓Cocina-comedor integrada y 1 baño⁣
+⁣✓1 dormitorio en planta baja⁣
+⁣✓1 segundo dormitorio en entrepiso con salida a balcón a la calle⁣
+
+📌 Ingreso: 
+* 1 mes de depósito 
+* 1 mes de alquiler 
+* 1 mes de contrato inmobiliario⁣
+⁣
+✉️Escribinos para recibir más info y coordinar una visita.⁣⁣⁣`
   },
 ];

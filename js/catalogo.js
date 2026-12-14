@@ -31,6 +31,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Filtrar propiedades visibles (excluye las que tengan visible: false)
+  const propiedadesVisibles = (typeof listaPropiedades !== 'undefined')
+    ? listaPropiedades.filter(p => p.visible !== false)
+    : [];
+
   // Configuración de paginación
   const propiedadesPorPagina = 12;
   let paginaActual = 1;
@@ -244,7 +249,7 @@ document.addEventListener('DOMContentLoaded', () => {
       document.querySelectorAll('input[name="comodidad"]:checked')
     ).map(cb => cb.value);
 
-    resultadosActuales = listaPropiedades.filter(p => {
+    resultadosActuales = propiedadesVisibles.filter(p => {
       const matchTipo = tipo === '' || p.tipo === tipo;
       const matchOp = op === '' || p.operacion === op;
       const matchZona = zona === '' || p.zona.toLowerCase() === zona.toLowerCase();
@@ -268,8 +273,8 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   actualizarContadoresGlobales();
-  if (typeof listaPropiedades !== 'undefined') {
-    resultadosActuales = listaPropiedades;
+  if (propiedadesVisibles.length > 0) {
+    resultadosActuales = propiedadesVisibles;
     renderizarPropiedades();
   }
 });
