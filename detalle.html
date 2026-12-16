@@ -177,6 +177,13 @@
           </div>
         `;
       } else if (propiedad) {
+        const estaAlquilada = propiedad.estado === 'alquilada';
+
+        if (estaAlquilada) {
+          const favsSinAlquilada = obtenerFavoritos().filter(id => id !== propiedad.id);
+          localStorage.setItem('tercerAireFavoritos', JSON.stringify(favsSinAlquilada));
+        }
+
         document.getElementById('detalleZona').textContent = `${propiedad.zona} • REF: ${propiedad.id}`;
         document.getElementById('detalleTitulo').textContent = propiedad.titulo;
         document.title = `${propiedad.titulo} (${propiedad.id}) | Tercer Aire`;
@@ -292,21 +299,28 @@
           <aside class="detalle-tarjeta-precio">
             <p class="detalle-tarjeta-precio__etiqueta">Valor de la propiedad</p>
             <h3 class="detalle-tarjeta-precio__valor">${propiedad.precioTexto}</h3>
-            <a href="contacto.html" class="boton boton--primario">Consultar por esta propiedad</a>
-            
-            <a href="https://wa.me/5492665105831?text=${encodeURIComponent(`Hola! Me interesa la propiedad ${propiedad.id} - ${propiedad.titulo} (${propiedad.precioTexto}). Quisiera más información.`)}" 
-               target="_blank" 
-               rel="noopener noreferrer" 
-               class="boton boton--primario" 
-               style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; background-color: #25d366; border-color: #25d366; color: #fff;">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.198-.198.347-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
-              Consultar por WhatsApp
-            </a>
 
-            <!-- BOTÓN DE FAVORITOS EN DETALLE CON SVG -->
-            <button type="button" id="btnDetalleFav" class="boton" style="width: 100%; margin-top: 0.75rem; background-color: var(--hueso, #f4f1ea); color: var(--oxido, #c0392b); border: 1px solid var(--oxido, #c0392b); display: flex; align-items: center; justify-content: center; gap: 0.5rem; font-weight: 600; cursor: pointer;">
-              <span id="iconoCorazonDetalle" style="display: flex; align-items: center;"></span> <span id="textoDetalleFav">Guardar en Favoritos</span>
-            </button>
+            ${estaAlquilada ? `
+              <div style="background-color: #fdecea; border: 1px solid #e6b0aa; color: #a93226; padding: 0.85rem; border-radius: 6px; text-align: center; font-weight: 700; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.06em;">
+                Propiedad alquilada — Sin disponibilidad
+              </div>
+            ` : `
+              <a href="contacto.html" class="boton boton--primario">Consultar por esta propiedad</a>
+              
+              <a href="https://wa.me/5492665105831?text=${encodeURIComponent(`Hola! Me interesa la propiedad ${propiedad.id} - ${propiedad.titulo} (${propiedad.precioTexto}). Quisiera más información.`)}" 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="boton boton--primario" 
+                 style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; background-color: #25d366; border-color: #25d366; color: #fff;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.198-.198.347-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                Consultar por WhatsApp
+              </a>
+
+              <!-- BOTÓN DE FAVORITOS EN DETALLE CON SVG -->
+              <button type="button" id="btnDetalleFav" class="boton" style="width: 100%; margin-top: 0.75rem; background-color: var(--hueso, #f4f1ea); color: var(--oxido, #c0392b); border: 1px solid var(--oxido, #c0392b); display: flex; align-items: center; justify-content: center; gap: 0.5rem; font-weight: 600; cursor: pointer;">
+                <span id="iconoCorazonDetalle" style="display: flex; align-items: center;"></span> <span id="textoDetalleFav">Guardar en Favoritos</span>
+              </button>
+            `}
 
             <a href="propiedades.html" style="display: block; text-align: center; margin-top: 1rem; font-size: 0.9rem; color: var(--pizarra);">← Volver al catálogo</a>
 
@@ -326,38 +340,40 @@
         const iconoCorazon = document.getElementById('iconoCorazonDetalle');
         const textoFav = document.getElementById('textoDetalleFav');
 
-        let favsList = obtenerFavoritos();
-        let esFavorito = favsList.includes(propiedad.id);
+        if (!estaAlquilada && btnDetalleFav) {
+          let favsList = obtenerFavoritos();
+          let esFavorito = favsList.includes(propiedad.id);
 
-        function actualizarEstadoDetalleFav() {
-          if (esFavorito) {
-            iconoCorazon.innerHTML = svgCorazonLleno;
-            textoFav.textContent = 'Quitar de Favoritos';
-            btnDetalleFav.style.backgroundColor = 'var(--oxido, #c0392b)';
-            btnDetalleFav.style.color = '#ffffff';
-          } else {
-            iconoCorazon.innerHTML = svgCorazonVacio;
-            textoFav.textContent = 'Guardar en Favoritos';
-            btnDetalleFav.style.backgroundColor = 'var(--hueso, #f4f1ea)';
-            btnDetalleFav.style.color = 'var(--oxido, #c0392b)';
+          function actualizarEstadoDetalleFav() {
+            if (esFavorito) {
+              iconoCorazon.innerHTML = svgCorazonLleno;
+              textoFav.textContent = 'Quitar de Favoritos';
+              btnDetalleFav.style.backgroundColor = 'var(--oxido, #c0392b)';
+              btnDetalleFav.style.color = '#ffffff';
+            } else {
+              iconoCorazon.innerHTML = svgCorazonVacio;
+              textoFav.textContent = 'Guardar en Favoritos';
+              btnDetalleFav.style.backgroundColor = 'var(--hueso, #f4f1ea)';
+              btnDetalleFav.style.color = 'var(--oxido, #c0392b)';
+            }
           }
-        }
 
-        actualizarEstadoDetalleFav();
-
-        btnDetalleFav.addEventListener('click', () => {
-          let favs = obtenerFavoritos();
-          if (favs.includes(propiedad.id)) {
-            favs = favs.filter(id => id !== propiedad.id);
-            esFavorito = false;
-          } else {
-            favs.push(propiedad.id);
-            esFavorito = true;
-          }
-          localStorage.setItem('tercerAireFavoritos', JSON.stringify(favs));
           actualizarEstadoDetalleFav();
-          actualizarContadorFlotante();
-        });
+
+          btnDetalleFav.addEventListener('click', () => {
+            let favs = obtenerFavoritos();
+            if (favs.includes(propiedad.id)) {
+              favs = favs.filter(id => id !== propiedad.id);
+              esFavorito = false;
+            } else {
+              favs.push(propiedad.id);
+              esFavorito = true;
+            }
+            localStorage.setItem('tercerAireFavoritos', JSON.stringify(favs));
+            actualizarEstadoDetalleFav();
+            actualizarContadorFlotante();
+          });
+        }
 
         const contenedorMapa = document.getElementById('contenedorMapa');
         if (contenedorMapa && propiedad.mapaHtml) {

@@ -475,6 +475,7 @@ Posibilidad de financiación con una entrega del 50%.⁣
   },
 {
     id: "CS-006",
+    estado: "alquilada",
     titulo: "ALQUILER | CASA EN CORTADERAS - SAN LUIS",
     tipo: "casa",
     operacion: "alquiler",
@@ -525,6 +526,9 @@ Requisitos para ingresar: ⁣
     operacion: "alquiler",
     zona: "Cortaderas",
     moneda: "ARS",
+    ambientes: "",
+    superficie: "",
+    superficieCubierta: "",
     valorNum: null,
     precioTexto: "A consultar",
     extras: ["patio", "mascotas", "pileta", "parrilla", "cochera"],
@@ -726,8 +730,8 @@ Características del lote:⁣
     extras: [""],
     mapaHtml: '<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d877.188150266744!2d-65.0103280714909!3d-32.4083749983569!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzLCsDI0JzMwLjIiUyA2NcKwMDAnMzQuOSJX!5e1!3m2!1ses-419!2sar!4v1797206794556!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>',
     imagenes: [
-      "props/DP/DP-002/dp00201.jpg",
       "props/DP/DP-002/dp00202.jpg",
+      "props/DP/DP-002/dp00201.jpg",
       "props/DP/DP-002/dp00203.jpg",
       "props/DP/DP-002/dp00204.jpg",
       "props/DP/DP-002/dp00205.jpg",
