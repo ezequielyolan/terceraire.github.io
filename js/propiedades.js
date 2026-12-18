@@ -715,6 +715,7 @@ Características del lote:⁣
   },
 {
     id: "DP-002",
+    estado: "alquilada",
     titulo: "ALQUILER en Carpintería a una cuadra de la plaza⁣",
     tipo: "departamento",
     operacion: "alquiler",
